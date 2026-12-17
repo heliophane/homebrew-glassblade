@@ -5,14 +5,9 @@ Homebrew tap for [Glassblade](https://github.com/heliophane/glassblade), a nativ
 ## Install
 
 ```sh
-brew install --cask heliophane/glassblade/glassblade
-```
-
-Or tap first:
-
-```sh
 brew tap heliophane/glassblade
-brew install --cask glassblade
+brew trust heliophane/glassblade   # required on newer Homebrew for third-party taps
+brew install --cask heliophane/glassblade/glassblade
 ```
 
 ## First launch
